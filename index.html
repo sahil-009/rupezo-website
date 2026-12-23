@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rupezo – Credit without fuss</title>
+<meta name="claude:search" content="Website for Rupezo, a digital loan platform. Dark, near-black landing page with huge type, a glowing phone and rupee coin, a fanned deck of loan cards, falling rupee coins and notes, a working EMI calculator with coin stacks and FAQs. Also known as a fintech landing page or lending homepage.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Personal and small-business loans for India's growing towns. Apply on your phone, see the full cost first, then decide.">
+<meta name="theme-color" content="#020807">
+<meta property="og:title" content="Rupezo – Credit without fuss">
+<meta property="og:description" content="Apply on your phone, see the full cost first, then decide. Personal, business, supplier and student loans through lending partners.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='19' fill='%236fdcb9'/%3E%3Cpath d='M12 11h17M12 17.5h17M12 11h6c10 0 10 12.5 0 12.5h-5l11 9' fill='none' stroke='%2306352c' stroke-width='3.6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Raleway:wght@700;800;900&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#020807;--ink:#f6fbf9;--dim:#a9bab5;--mint:#6fdcb9;--deep:#06352c;--line:#24332f;--gold:#f0b45c;--lilac:#c99be8;--sky:#74c3df;--leaf:#6fae84}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Raleway,"Arial Black",sans-serif;font-weight:900;text-transform:uppercase;letter-spacing:-.035em;margin:0;font-feature-settings:"lnum"}
+h2{font-size:clamp(32px,4.4vw,52px);line-height:1;text-wrap:balance}
+h2 em{font-style:normal;color:var(--mint)}
+p{margin:0;color:var(--dim)}a{color:inherit}
+.w{width:min(1120px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;min-width:150px;padding:0 22px;border:1px solid #dfe9e5;background:transparent;color:var(--ink);font:700 14px/1 "Plus Jakarta Sans",sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.btn.on{background:var(--mint);border-color:var(--mint);color:var(--deep)}.btn.on:hover{background:#a5f0d8}
+.btn.sq{min-width:60px;padding:0}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.skip{position:absolute;left:12px;top:-60px;z-index:50;background:var(--mint);color:var(--deep);padding:10px 14px;font-weight:700;text-decoration:none}.skip:focus{top:10px}
+::selection{background:var(--mint);color:var(--deep)}
+section{position:relative;padding-block:clamp(70px,10vw,130px)}
+@supports(animation-timeline:view()){.up{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 70%}}
+@keyframes up{from{opacity:.1;transform:translateY(46px)}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:rgba(2,8,7,.86);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s}
+.top.s{border-bottom-color:var(--line)}
+.top .w{display:flex;align-items:center;justify-content:space-between;gap:20px;height:66px}
+.logo{display:flex;align-items:center;gap:10px;font:900 22px/1 Raleway,sans-serif;letter-spacing:-.03em;text-decoration:none}
+.logo svg{width:30px;height:30px}
+.top nav{display:flex;align-items:center;gap:28px;font-size:14px;font-weight:600}
+.top nav a{text-decoration:none;padding:12px 0;position:relative}.top nav a:hover,.top nav a.cur{color:var(--mint)}
+.top nav a.cur::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:2px;background:var(--mint)}
+.top .cta{min-height:40px;min-width:0;padding:0 16px;font-size:13px}
+.menu{display:none;width:44px;height:44px;background:none;border:1px solid var(--line);color:var(--ink);cursor:pointer;padding:0}
+.menu span,.menu span::before,.menu span::after{display:block;width:18px;height:2px;background:currentColor;margin:auto;position:relative;transition:transform .25s,background .25s}
+.menu span::before,.menu span::after{content:"";position:absolute;left:0}.menu span::before{top:-6px}.menu span::after{top:6px}
+.menu[aria-expanded="true"] span{background:transparent}.menu[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}.menu[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+.prog{position:absolute;left:0;bottom:-1px;height:2px;background:var(--mint);width:100%;transform-origin:0 50%;transform:scaleX(0)}
+@media(max-width:860px){
+.menu{display:block}.top .cta{display:none}
+.top nav{position:fixed;inset:66px 0 auto;flex-direction:column;align-items:stretch;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 20px 24px;font-size:20px;font-family:Raleway,sans-serif;font-weight:800;visibility:hidden;opacity:0;transform:translateY(-8px);transition:opacity .2s,transform .2s,visibility .2s}
+.top nav.open{visibility:visible;opacity:1;transform:none}
+.top nav a{padding:14px 0;border-bottom:1px solid var(--line)}.top nav a.cur::after{display:none}
+}
+</style>
+<canvas id="rain" aria-hidden="true"></canvas>
+<a class="skip" href="#loans">Skip to content</a>
+<header class="top" id="top"><div class="w">
+<a class="logo" href="#home" aria-label="Rupezo home"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#6fdcb9"/><path d="M12 11h17M12 17.500h17M12 11h6c10 0 10 12.500 0 12.500h-5l11 9" fill="none" stroke="#06352c" stroke-width="3.600"/></svg>Rupezo</a>
+<button class="menu" id="menu" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span></button>
+<nav aria-label="Main" id="nav"><a href="#loans">Loans</a><a href="#how">How it works</a><a href="#emi">EMI calculator</a><a href="#mission">Mission</a><a href="#faq">FAQ</a><a class="btn on cta" href="#access">Get early access</a></nav>
+</div><div class="prog" id="prog"></div></header>
+
+<style>
+.hero{padding-block:clamp(36px,5vw,64px) 60px;overflow:clip}
+#rain{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.hero .w{z-index:1}
+.lead,#vs .w>p,.two>div>p,#how .g>div>p,#mission .w>p,#faq .w>p,.route small,.note,.sum p,.stats span{text-shadow:0 0 6px var(--bg),0 0 14px var(--bg),0 0 24px var(--bg)}
+.hero .w{position:relative}
+h1{position:relative;font-size:clamp(48px,min(13.2vw,17vh),142px);line-height:.88;letter-spacing:-.05em;padding-left:.32em;animation:in .9s both}
+h1 span{display:block;position:relative}
+h1 .t{z-index:2}h1 .b{margin-left:.55em;white-space:nowrap}
+h1 .o{display:inline-block;width:.86em;height:.72em;position:relative}
+.coin{position:absolute;left:-.02em;top:-.1em;width:.9em;height:.9em;z-index:3;animation:drop 1s .35s cubic-bezier(.2,1.3,.4,1) both}
+.phone{position:absolute;left:-.62em;top:.5em;width:3.1em;height:3.72em;z-index:-1;animation:rise 1.1s .3s cubic-bezier(.2,.8,.2,1) both}
+.lead{max-width:350px;margin:clamp(28px,4vw,46px) 0 34px;font-size:17px}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+.sc{position:absolute;right:0;bottom:12px;font-size:14px;font-weight:600;text-decoration:none}
+@keyframes in{from{opacity:.3}}
+@keyframes drop{from{opacity:0;transform:translateY(-1.6em) rotate(-120deg)}}
+@keyframes rise{from{opacity:0;transform:translate(.4em,1em) rotate(8deg)}}
+@media(max-width:700px){h1{padding-left:0;font-size:min(16vw,110px)}h1 .b{margin-left:.2em}.phone{left:-.9em;width:2.9em}.lead{margin-top:2.6em;padding-top:min(26vw,190px);max-width:none}.sc{display:none}}
+.kfs{position:absolute;right:0;top:6px;z-index:4;width:300px;background:#f6fbf9;color:#10211d;padding:20px 20px 18px;box-shadow:12px 12px 0 var(--deep),12px 12px 0 1px var(--mint);transform:rotate(2deg);animation:kin .8s 1s cubic-bezier(.2,1.2,.4,1) both}
+.kfs::before{content:"";position:absolute;left:0;right:0;top:-8px;height:8px;background:radial-gradient(circle at 6px 8px,#f6fbf9 6px,transparent 6.5px) 0 0/12px 8px}
+.kfs h3{font:800 13px/1.2 "Plus Jakarta Sans",sans-serif;text-transform:none;letter-spacing:0;display:flex;justify-content:space-between;gap:10px;padding-bottom:12px;border-bottom:2px dashed #b9cbc5}
+.kfs h3 small{font-weight:600;color:#557069}
+.kfs dl{margin:6px 0 0;display:grid;grid-template-columns:1fr auto;font-size:14px}
+.kfs dt,.kfs dd{padding:7px 0;border-bottom:1px solid #dde8e4;margin:0}.kfs dt{color:#3e5a53;font-weight:500}.kfs dd{font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+.kfs dl>*{animation:row .4s both}
+.kfs .big{font-size:18px;color:var(--deep)}
+.kfs .ok{color:#1d7a62}
+.kfs .stamp{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:13px;font-weight:600;color:#3e5a53;line-height:1.35}
+.kfs .stamp svg{flex:none;width:34px;height:34px}
+@keyframes kin{from{opacity:0;transform:translateY(30px) rotate(8deg)}}
+@keyframes row{from{opacity:0;transform:translateX(-8px)}}
+@media(max-width:1120px){.kfs{position:relative;right:auto;top:auto;margin-top:52px;width:min(380px,100%);transform:rotate(-1deg)}}
+</style>
+<section class="hero" id="home">
+<div class="w">
+<h1 aria-label="Credit without fuss"><span class="t" aria-hidden="true">Credit</span><span class="t b" aria-hidden="true">With<i class="o">
+<svg class="phone" viewBox="0 0 310 372"><defs>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".68" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+<mask id="m"><rect x="-60" y="-60" width="460" height="450" fill="url(#fade)"/></mask>
+<clipPath id="sc"><path d="M85 78 212 51q15-3 18 12l52 262q3 15-12 18l-127 27q-15 3-18-12L73 96q-3-15 12-18z"/></clipPath></defs>
+<g mask="url(#m)">
+<path d="M58 78 218 40q22-5 27 17l60 300q4 22-18 27l-150 32q-22 5-27-17L40 104q-4-21 18-26z" fill="#ff7b2e"/>
+<path d="M66 75 222 41q21-4 25 16l58 298q4 21-17 26l-146 31q-21 5-26-16L49 102q-4-22 17-27z" fill="#8f1f2f"/>
+<path d="M76 71 224 40q19-4 23 14l58 298q3 19-15 23l-140 30q-19 4-23-14L61 95q-4-20 15-24z" fill="#0d2c3a" stroke="#01080a" stroke-width="4"/>
+<path d="M85 78 212 51q15-3 18 12l52 262q3 15-12 18l-127 27q-15 3-18-12L73 96q-3-15 12-18z" fill="#17556a"/>
+<g clip-path="url(#sc)"><path d="M40 60 150 40 260 400H110z" fill="#1f7187"/><path d="M60 40 230 20 190 170 100 150z" fill="#6fdcb9" opacity=".4"/><path d="M110 40 200 20 170 130 130 120z" fill="#d5fff0" opacity=".45"/>
+<g transform="matrix(.978 -.208 .195 .98 84 148)">
+<rect x="14" y="26" width="124" height="66" fill="#02100f"/><circle cx="38" cy="59" r="15" fill="#6fdcb9"/><path d="m31 59 5 6 10-12" fill="none" stroke="#06352c" stroke-width="4"/><path d="M64 51h58M64 67h38" stroke="#f6fbf9" stroke-width="7"/>
+<path d="M14 112h124M14 128h84" stroke="#0d2c3a" stroke-width="7"/><rect x="14" y="146" width="124" height="28" fill="#f0b45c"/></g>
+</g>
+<path d="M247 62l56 288M240 45q5 3 7 14" fill="none" stroke="#ff9a4a" stroke-width="7"/>
+<path d="M254 130l8-2M257 146l12-3M260 162l9-2M263 178l14-3M266 194l9-2M269 210l13-3" stroke="#01080a" stroke-width="3"/>
+<path d="M62 110l12 60M66 104l4 18" stroke="#ff7b2e" stroke-width="4"/>
+<path d="M131 74l46-10" stroke="#01080a" stroke-width="9" stroke-linecap="round"/>
+</g>
+<g fill="#6fdcb9" stroke="#01080a" stroke-width="4"><ellipse cx="270" cy="22" rx="17" ry="13" transform="rotate(-24 270 22)"/><ellipse cx="32" cy="176" rx="12" ry="16" transform="rotate(18 32 176)" fill="#f0b45c"/><ellipse cx="300" cy="92" rx="9" ry="12" transform="rotate(20 300 92)" fill="#f0b45c"/></g>
+</svg>
+<svg class="coin" viewBox="0 0 100 100"><ellipse cx="54" cy="54" rx="44" ry="45" fill="#ff7b2e"/><circle cx="49" cy="49" r="45" fill="#6fdcb9" stroke="#01080a" stroke-width="3"/><circle cx="49" cy="49" r="35" fill="none" stroke="#2c8f76" stroke-width="3" stroke-dasharray="9 4"/><path d="M14 34A38 38 0 0 1 36 13" fill="none" stroke="#e4fff6" stroke-width="6" stroke-linecap="round"/><path d="M33 28h34M33 41h34M33 28h11c20 0 20 25 0 25h-9l22 20" fill="none" stroke="#06352c" stroke-width="7.500"/></svg></i>ut</span><span class="t" aria-hidden="true">Fuss</span></h1>
+<p class="lead">Personal and small-business loans for India's growing towns. Apply on your phone, see the full cost first, then decide.</p>
+<div class="row"><a class="btn on" href="#emi">Check your EMI</a><a class="btn" href="#how">How it works</a></div>
+<aside class="kfs" aria-label="Sample Key Facts Statement">
+<h3>Key Facts, before you sign <small>Sample</small></h3>
+<dl>
+<dt style="animation-delay:1.3s">Loan amount</dt><dd style="animation-delay:1.3s" id="k1">₹1,00,000</dd>
+<dt style="animation-delay:1.45s">Repay over</dt><dd style="animation-delay:1.45s" id="k2">12 months</dd>
+<dt style="animation-delay:1.6s">Yearly rate</dt><dd style="animation-delay:1.6s" id="k3">18%</dd>
+<dt style="animation-delay:1.75s">Total interest</dt><dd style="animation-delay:1.75s" id="k4">₹10,016</dd>
+<dt style="animation-delay:1.9s">Hidden charges</dt><dd style="animation-delay:1.9s" class="ok">None</dd>
+<dt style="animation-delay:2.05s">Monthly EMI</dt><dd style="animation-delay:2.05s" class="big" id="k5">₹9,168</dd>
+</dl>
+<p class="stamp"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="15" fill="#6fdcb9" stroke="#06352c" stroke-width="2"/><path d="m10 17 5 5 9-10" fill="none" stroke="#06352c" stroke-width="3"/></svg>Every fee and due date is on one page. You choose after reading it.</p>
+</aside>
+<a class="sc" href="#loans">↓ Scroll down</a>
+</div></section>
+
+<style>
+.stats{display:grid;grid-template-columns:repeat(4,1fr);text-align:center;padding-block:20px 30px}
+.stats div{padding:6px 14px;position:relative}
+.stats div+div::before{content:"";position:absolute;left:0;top:0;height:100%;width:1px;background:linear-gradient(transparent,#7d938c,transparent)}
+.stats b{display:block;font-size:clamp(34px,4.4vw,50px);line-height:1.1;color:#a4efd8;font-weight:600;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.stats span{font-size:14px;font-weight:600}
+@media(max-width:700px){.stats{grid-template-columns:1fr 1fr;row-gap:34px}.stats div:nth-child(3)::before{display:none}}
+</style>
+<div class="w stats">
+<div><b><i data-n="100" style="font-style:normal">100</i>%</b><span>Online application</span></div>
+<div><b><i data-n="2" style="font-style:normal">2</i></b><span>IDs to start: PAN and Aadhaar</span></div>
+<div><b>0</b><span>Branch visits</span></div>
+<div><b><i data-n="24" style="font-style:normal">24</i>/7</b><span>Apply any day, any hour</span></div>
+</div>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:50px;align-items:center}
+.two h2+p{margin-top:24px;max-width:400px}.two .row{margin-top:34px}
+.deck{position:relative;height:430px;perspective:1200px}
+.card{position:absolute;left:50%;top:20px;width:min(320px,74vw);height:380px;margin-left:calc(min(320px,74vw)/-2);padding:26px;color:#10211d;overflow:hidden;transition:transform .6s cubic-bezier(.3,1.2,.4,1),opacity .4s;cursor:pointer}
+.card h3,.step h3{font-size:23px;font-weight:800;line-height:1.05;letter-spacing:-.02em}
+.card p,.step p{color:#10211d;font-size:15px;line-height:1.45;margin-top:10px;font-weight:500}
+.card>svg{position:absolute;left:50%;bottom:14px;width:210px;margin-left:-105px}
+.card::before,.step::before{content:"";position:absolute;inset:0;opacity:.2;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='380'%3E%3Cg stroke='%23012' fill='%23012'%3E%3Cpath fill='none' d='M-10 90 90 160 210 70 330 130M90 160 60 300 190 340 210 70M190 340 330 260M60 300-10 350'/%3E%3Ccircle cx='90' cy='160' r='7'/%3E%3Ccircle cx='210' cy='70' r='10'/%3E%3Ccircle cx='60' cy='300' r='9'/%3E%3Ccircle cx='190' cy='340' r='6'/%3E%3C/g%3E%3C/svg%3E")}
+.card>*{position:relative}.card>svg{position:absolute}
+.card[data-p="0"]{z-index:3}
+.card[data-p="1"]{z-index:2;transform:translate(48%,8px) rotate(8deg) scale(.86)}
+.card[data-p="3"]{z-index:2;transform:translate(-48%,8px) rotate(-8deg) scale(.86)}
+.card[data-p="2"]{z-index:1;transform:scale(.7);opacity:0}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}.card[data-p="1"]{transform:translate(14%,8px) rotate(7deg) scale(.88)}.card[data-p="3"]{transform:translate(-14%,8px) rotate(-7deg) scale(.88)}}
+.card .who{display:inline-block;margin-top:14px;font-size:13px;font-weight:700;padding:5px 10px;border:2px solid currentColor}
+.dots{display:flex;gap:8px;margin-top:22px}
+.dots button{width:30px;height:30px;padding:0;border:0;background:none;cursor:pointer;position:relative}
+.dots button::before{content:"";position:absolute;left:3px;right:3px;top:13px;height:4px;background:var(--line);transition:background .3s}
+.dots button[aria-current="true"]::before{background:var(--mint)}
+.dots button span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.deck{touch-action:pan-y}
+</style>
+<section id="loans"><div class="w two">
+<div class="up"><h2>One app, four ways to borrow</h2><p>Pick what fits your life. Every loan is assessed by a lending partner.</p>
+<div class="row"><button class="btn sq" id="prev" aria-label="Previous loan type">←</button><button class="btn sq" id="next" aria-label="Next loan type">→</button></div>
+<div class="dots" id="dots"><button aria-current="true"><span>Salaried loans</span></button><button><span>Small business loans</span></button><button><span>Supplier finance</span></button><button><span>Student loans</span></button></div></div>
+<div class="deck" id="deck" aria-live="polite">
+<article class="card" data-p="0" style="background:var(--mint)"><h3>Salaried loans</h3><p>For rent deposits, repairs, weddings and the month that ran long.</p><span class="who">For salaried staff</span>
+<svg viewBox="0 0 210 190" stroke="#06231d" stroke-width="5" stroke-linejoin="round" aria-hidden="true"><path d="M76 62V42q0-10 10-10h38q10 0 10 10v20" fill="none" stroke-width="10"/><path d="M22 66q0-8 8-8h150q8 0 8 8v96q0 8-8 8H30q-8 0-8-8z" fill="#1f8f76"/><path d="M24 160q90-8 162-60v62q0 6-6 6H30q-6 0-6-8z" fill="#14695a" stroke="none"/><path d="M22 100q83 36 166 0" fill="none"/><rect x="90" y="100" width="30" height="28" fill="#f0b45c"/><path d="M36 72h54M36 82h26" stroke="#c9ffee"/><path d="M150 152l20-12M156 160l22-14M144 146l14-8" stroke-width="3"/></svg></article>
+<article class="card" data-p="1" style="background:var(--gold)"><h3>Small business loans</h3><p>Stock up before the season, fix the shopfront or add a counter.</p><span class="who">For shop and business owners</span>
+<svg viewBox="0 0 210 190" stroke="#2b1503" stroke-width="5" stroke-linejoin="round" aria-hidden="true"><path d="M30 80h150v94H30z" fill="#fff0cf"/><path d="M30 80h150v26q-75 16-150 4z" fill="#d18a34" stroke="none"/><path d="M26 34h158l14 44H12z" fill="#e2502f"/><path d="M58 34 50 78M90 34l-3 44M122 34l3 44M152 34l9 44" /><path d="M12 78q0 18 19 18t19-18q0 18 18 18t19-18q0 18 19 18t19-18q0 18 18 18t19-18q0 18 18 18t18-18z" fill="#fff"/><rect x="44" y="112" width="70" height="42" fill="#5aa7bd"/><path d="M52 146l26-28M66 148l28-30" stroke="#d9f6ff" stroke-width="4"/><path d="M130 112h34v62h-34z" fill="#8c3d1c"/><circle cx="157" cy="144" r="2"/><path d="M6 174h198" /></svg></article>
+<article class="card" data-p="2" style="background:var(--sky)"><h3>Supplier finance</h3><p>The lender pays your supplier directly. You receive the material.</p><span class="who">For traders and builders</span>
+<svg viewBox="0 0 210 190" stroke="#04202b" stroke-width="5" stroke-linejoin="round" aria-hidden="true"><path d="M10 56h118v96H10z" fill="#f0b45c"/><path d="M10 118q66 4 118-34v68H10z" fill="#c9832f" stroke="none"/><path d="M10 56h118v96H10zM50 56v96M90 56v96" fill="none"/><path d="M128 84h38l32 34v34h-70z" fill="#e2502f"/><path d="M142 96h20l18 22h-38z" fill="#dff7ff"/><circle cx="46" cy="154" r="19" fill="#10333f"/><circle cx="46" cy="154" r="7" fill="#dff7ff"/><circle cx="160" cy="154" r="19" fill="#10333f"/><circle cx="160" cy="154" r="7" fill="#dff7ff"/><path d="M4 176h202"/></svg></article>
+<article class="card" data-p="3" style="background:var(--lilac)"><h3>Student loans</h3><p>Fees, a laptop or a first month in a new city.</p><span class="who">For students 18 and over</span>
+<svg viewBox="0 0 210 190" stroke="#220a33" stroke-width="5" stroke-linejoin="round" aria-hidden="true"><path d="M52 92v44q52 34 106 0V92z" fill="#7a3fa3"/><path d="M110 118l48-22v40q-22 16-48 16z" fill="#5b2a80" stroke="none"/><path d="M105 34 200 78l-95 44L10 78z" fill="#8f52ba"/><path d="M105 34 200 78l-20 9-92-44z" fill="#b57add" stroke="none"/><path d="M105 34 200 78l-95 44L10 78z" fill="none"/><path d="M105 78l72 14v44" fill="none" stroke="#f0b45c" stroke-width="6"/><path d="M168 134h18l5 34h-28z" fill="#f0b45c"/><path d="M30 80l46 21M44 78l36 17" stroke-width="3"/></svg></article>
+</div></div></section>
+
+<style>
+#vs h2{max-width:12em}
+#vs .w>p{margin-top:22px;max-width:460px}
+.vs{margin-top:48px;border:1px solid var(--line)}
+.vs .r{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.4fr) minmax(0,1.6fr);border-top:1px solid var(--line)}
+.vs .r:first-child{border-top:0}
+.vs .r>*{padding:20px 22px;margin:0}
+.vs .h{font-weight:700;font-size:14px;color:var(--dim)}
+.vs .h .us{color:var(--deep)}
+.vs .r>:nth-child(3){background:rgba(111,220,185,.07);color:var(--ink);font-weight:600;border-left:2px solid var(--mint)}
+.vs .h>:nth-child(3){background:var(--mint)}
+.vs .r>:first-child{font-weight:700;color:var(--ink)}
+.vs .r>:nth-child(2){color:#7f918c;text-decoration:line-through;text-decoration-color:rgba(240,180,92,.6);text-decoration-thickness:2px}
+.vs .h>*{text-decoration:none!important}
+.vs .r:not(.h):hover>:nth-child(3){background:rgba(111,220,185,.14)}
+@media(max-width:700px){.vs .r{grid-template-columns:1fr 1fr}.vs .r>:first-child{grid-column:1/-1;padding-bottom:0}.vs .h>:first-child{display:none}.vs .r>*{padding:14px 16px}.vs .r:not(.h)>:first-child{padding-top:16px;font-size:14px;color:var(--mint)}}
+</style>
+<section id="vs"><div class="w up"><h2>The branch way, and the Rupezo way</h2><p>Borrowing should not cost you a day's wages in travel and queues. Here is what changes.</p>
+<div class="vs" role="table" aria-label="Branch loan compared with Rupezo">
+<div class="r h" role="row"><p role="columnheader">Step</p><p role="columnheader">Typical branch loan</p><p role="columnheader" class="us">With Rupezo</p></div>
+<div class="r" role="row"><p role="rowheader">Applying</p><p role="cell">Travel to a branch, in office hours</p><p role="cell">On your phone, any day, any hour</p></div>
+<div class="r" role="row"><p role="rowheader">Documents</p><p role="cell">Photocopies, signatures, couriers</p><p role="cell">PAN, Aadhaar and income proof, checked online</p></div>
+<div class="r" role="row"><p role="rowheader">Knowing the cost</p><p role="cell">Fees often explained after signing</p><p role="cell">One Key Facts page before you accept</p></div>
+<div class="r" role="row"><p role="rowheader">Getting the money</p><p role="cell">Cheque, cash or another visit</p><p role="cell">Sent to your bank, or paid to your supplier</p></div>
+<div class="r" role="row"><p role="rowheader">Changing your mind</p><p role="cell">Hard to undo once signed</p><p role="cell">A cooling-off period to return it without penalty</p></div>
+</div></div></section>
+
+<style>
+#mission{text-align:center}
+#mission .k2{font-weight:700;font-size:14px;color:var(--ink);margin-bottom:14px}
+#mission h2{max-width:13em;margin-inline:auto}#mission .w>p:not(.k2){max-width:520px;margin:26px auto 0}
+.route{position:relative;width:min(980px,100%);margin:56px auto 48px;--d:7s}
+.route ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);position:relative}
+.route ol::before{content:"";position:absolute;left:10%;right:10%;top:31px;height:6px;background:repeating-linear-gradient(90deg,#3d524c 0 14px,transparent 14px 22px)}
+.route ol::after{content:"";position:absolute;left:10%;right:10%;top:31px;height:6px;background:var(--mint);transform-origin:0 50%;animation:fill var(--d) linear infinite}
+.route li{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:4px;padding:0 6px}
+.route .stop{width:68px;height:68px;border-radius:50%;background:var(--c);border:4px solid var(--bg);box-shadow:0 0 0 2px var(--c);display:grid;place-items:center;margin-bottom:12px;animation:ping var(--d) calc(var(--d) * var(--i) / 4.6) linear infinite}
+.route .stop svg{width:28px;height:28px}
+.route b{font-size:16px;color:var(--ink)}.route small{font-size:13px;color:var(--dim);line-height:1.4;max-width:15ch}
+.runner{position:absolute;left:10%;top:16px;width:36px;height:36px;margin-left:-18px;z-index:2;animation:run var(--d) linear infinite;filter:drop-shadow(0 4px 10px rgba(111,220,185,.5))}
+.runner svg{width:100%;height:100%;animation:spin 1.2s linear infinite}
+@keyframes fill{0%{transform:scaleX(0)}87%,100%{transform:scaleX(1);opacity:1}}
+@keyframes run{0%{left:10%;opacity:0}4%{opacity:1}87%{left:90%;opacity:1}95%,100%{left:90%;opacity:0}}
+@keyframes ping{0%{transform:scale(1)}4%{transform:scale(1.14)}10%,100%{transform:scale(1)}}
+@keyframes spin{to{transform:rotateY(360deg)}}
+@media(max-width:700px){
+.route{width:min(360px,100%);margin-top:40px}
+.route ol{grid-template-columns:1fr;gap:26px}
+.route ol::before,.route ol::after{left:31px;right:auto;top:34px;bottom:34px;width:6px;height:auto;background:repeating-linear-gradient(180deg,#3d524c 0 14px,transparent 14px 22px)}
+.route ol::after{background:var(--mint);transform-origin:50% 0;animation-name:fillv}
+.route li{display:grid;grid-template-columns:68px 1fr;column-gap:18px;align-items:center;text-align:left;padding:0}
+.route .stop{grid-row:span 2;margin:0}.route b{align-self:end}.route small{align-self:start;max-width:none}
+.runner{left:16px;top:34px;margin:0;animation-name:runv}
+}
+@keyframes fillv{0%{transform:scaleY(0)}87%,100%{transform:scaleY(1)}}
+@keyframes runv{0%{top:17px;opacity:0}4%{opacity:1}87%{top:calc(100% - 53px);opacity:1}95%,100%{top:calc(100% - 53px);opacity:0}}
+</style>
+<section id="mission"><div class="w up"><p class="k2">Our mission</p><h2>Fair credit for <em>every town</em></h2>
+<p>Good borrowers live far from big-city branches. Rupezo connects them with lending partners, and shows both sides the same clear facts.</p>
+<div class="route"><ol aria-label="How money reaches you"><li style="--c:#f6fbf9;--i:0"><span class="stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4.5 20.5c1.5-4 4.2-6 7.5-6s6 2 7.5 6" fill="none" stroke="#06231d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>You</b><small>Apply from your phone</small></li><li style="--c:#c99be8;--i:1"><span class="stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM7 10h4v5H7zM14 10h4M14 13h3" fill="none" stroke="#06231d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>ID check</b><small>PAN and Aadhaar, verified online</small></li><li style="--c:#74c3df;--i:2"><span class="stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19V13M10 19V8M15 19v-5M20 19V5M3 19h18" fill="none" stroke="#06231d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Credit check</b><small>Income and history, reviewed</small></li><li style="--c:#f0b45c;--i:3"><span class="stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4h12v17M4 21h16M9 8h2M13 8h2M9 12h2M13 12h2M10 21v-4h4v4" fill="none" stroke="#06231d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Lending partner</b><small>Approves and sets the terms</small></li><li style="--c:#6fdcb9;--i:4"><span class="stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 4l9 6M5 10v8M10 10v8M14 10v8M19 10v8M3 20h18" fill="none" stroke="#06231d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Your bank</b><small>The money lands here</small></li></ol><span class="runner" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="#6fdcb9" stroke="#01080a" stroke-width="2"/><path d="M12 11h17M12 17.500h17M12 11h6c10 0 10 12.500 0 12.500h-5l11 9" fill="none" stroke="#06352c" stroke-width="3.600"/></svg></span></div>
+<a class="btn on" href="#access">Get early access</a></div></section>
+
+<style>
+#how{overflow:clip}
+#how .g{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:50px;align-items:center;margin-left:max(20px,(100vw - 1120px)/2)}
+#how .g>div>p{margin-top:24px;max-width:340px}#how .row{margin-top:34px}
+.rail{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-right:40px}
+.step{flex:0 0 min(300px,78vw);scroll-snap-align:start;position:relative;height:410px;padding:26px;display:flex;flex-direction:column;justify-content:flex-end;color:#10211d}
+.step>svg{width:200px;height:190px;margin:0 auto auto;position:relative}.step h3,.step p{position:relative}
+@media(max-width:820px){#how .g{grid-template-columns:minmax(0,1fr);margin-left:20px}}
+</style>
+<section id="how"><div class="g"><div class="up"><h2>From phone to bank in four steps</h2><p>You can stop at any point before you sign. Checking the cost comes before accepting it.</p>
+<div class="row"><button class="btn sq" id="sp" aria-label="Previous step">←</button><button class="btn sq" id="sn" aria-label="Next step">→</button></div></div>
+<div class="rail" id="rail" tabindex="0" role="group" aria-label="Four steps">
+<article class="step" style="background:var(--mint)"><svg viewBox="0 0 200 190" stroke="#06231d" stroke-width="5" stroke-linejoin="round" aria-hidden="true"><g transform="rotate(-7 100 95)"><path d="M18 46h164v104H18z" fill="#fff"/><path d="M18 46h164v24H18z" fill="#e2502f"/><path d="M34 84h44v50H34z" fill="#f0b45c"/><circle cx="56" cy="102" r="9" fill="#7a3a12"/><path d="M38 133q18-26 36 0z" fill="#1f8f76"/><path d="M94 90h70M94 106h52M94 122h62"/></g><circle cx="160" cy="142" r="24" fill="#1f8f76"/><path d="m149 142 8 9 15-17" fill="none" stroke="#fff" stroke-width="6"/></svg><h3>1. Verify your ID</h3><p>Confirm your PAN and Aadhaar online. No photocopies, no courier.</p></article>
+<article class="step" style="background:var(--gold)"><svg viewBox="0 0 200 190" stroke="#2b1503" stroke-width="5" stroke-linejoin="round" aria-hidden="true"><path d="M26 20h104v144l-13-9-13 9-13-9-13 9-13-9-13 9-13-9-13 9z" fill="#fff6e2"/><path d="M42 44h56M42 62h70M42 80h40"/><path d="M46 132v-22M64 132v-34M82 132v-16" stroke="#e2502f" stroke-width="10"/><path d="M146 136l32 34" stroke-width="15"/><circle cx="126" cy="112" r="33" fill="#8bd3e8"/><path d="M106 108q4-16 20-18" fill="none" stroke="#fff"/></svg><h3>2. Share your income</h3><p>A bank statement, salary slip or GST record shows what you can comfortably repay.</p></article>
+<article class="step" style="background:var(--sky)"><svg viewBox="0 0 200 190" stroke="#04202b" stroke-width="5" stroke-linejoin="round" aria-hidden="true"><path d="M34 16h88l30 30v128H34z" fill="#fff"/><path d="M122 16v30h30z" fill="#b8dcea"/><path d="M52 58h60M52 76h82" /><path d="M50 92h86v28H50z" fill="#f0b45c"/><path d="M60 106h30M108 106h18"/><path d="M52 150q10-16 18-2t18-4 16 2" fill="none" stroke="#e2502f"/><path d="M112 146l54-62 18 15-54 62-23 9z" fill="#e2502f"/><path d="M112 146l18 15M155 97l18 15"/></svg><h3>3. Read the key facts</h3><p>One page with the yearly cost, every fee and each due date. Accept it only if it suits you.</p></article>
+<article class="step" style="background:var(--lilac)"><svg viewBox="0 0 200 190" stroke="#220a33" stroke-width="5" stroke-linejoin="round" aria-hidden="true"><path d="M100 14 184 64H16z" fill="#8f52ba"/><circle cx="100" cy="45" r="9" fill="#f0b45c"/><path d="M26 64h148v14H26z" fill="#fff"/><path d="M36 78h22v64H36zM89 78h22v64H89zM142 78h22v64h-22z" fill="#e9d3f8"/><path d="M26 142h148v14H26zM14 156h172v16H14z" fill="#fff"/><circle cx="156" cy="138" r="27" fill="#6fdcb9"/><path d="M146 126h21M146 134h21M146 126h7c12 0 12 15 0 15h-6l13 12" fill="none" stroke-width="4"/></svg><h3>4. Get the money</h3><p>The lender sends it straight to your bank account, or to your supplier for supplier finance.</p></article>
+</div></div></section>
+
+<style>
+#emi .w{align-items:center}
+.globe{position:relative;aspect-ratio:1;max-width:540px;margin-left:-60px}
+.globe canvas{width:100%;height:100%}
+.cap{position:absolute;bottom:4%;transform:translateX(-50%);text-align:center;margin:0;font-weight:700;font-size:clamp(18px,2vw,22px);color:var(--ink);line-height:1.2;white-space:nowrap}.cap small{display:block;font-size:13px;font-weight:600;color:var(--dim)}
+.tag{position:absolute;font-weight:700;font-size:clamp(17px,2vw,22px);white-space:nowrap;line-height:1.2;background:rgba(2,8,7,.75);padding:4px 8px}
+.tag small{display:block;font-size:14px;font-weight:500;color:var(--dim)}
+.tag::after{content:"";position:absolute;left:50%;top:100%;height:46px;width:1px;background:#cfe0da}
+.f{display:grid;grid-template-columns:1fr auto;gap:4px 16px;margin-top:22px;font-weight:600}
+.f output{color:var(--mint);font-variant-numeric:tabular-nums}
+.f input{grid-column:1/-1;width:100%;height:32px;margin:0;accent-color:var(--mint);cursor:pointer}
+.sum{display:flex;flex-wrap:wrap;gap:8px 34px;border-top:1px solid var(--line);margin-top:24px;padding-top:20px}
+.sum b{display:block;font-size:28px;line-height:1.2;font-weight:600;color:var(--ink)}
+.note{font-size:14px;margin-top:16px}
+@media(max-width:820px){.globe{margin:0 auto;width:100%;order:2}}
+.f input[type=range]{-webkit-appearance:none;appearance:none;height:32px;background:transparent}
+.f input[type=range]::-webkit-slider-runnable-track{height:6px;background:linear-gradient(90deg,var(--mint) var(--v,50%),var(--line) var(--v,50%))}
+.f input[type=range]::-moz-range-track{height:6px;background:var(--line)}
+.f input[type=range]::-moz-range-progress{height:6px;background:var(--mint)}
+.f input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;margin-top:-8px;background:var(--ink);border:4px solid var(--mint);border-radius:50%;transition:transform .15s}
+.f input[type=range]::-moz-range-thumb{width:14px;height:14px;background:var(--ink);border:4px solid var(--mint);border-radius:50%}
+.f input[type=range]:active::-webkit-slider-thumb{transform:scale(1.2)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;grid-column:1/-1}
+.chips button{font:600 13px "Plus Jakarta Sans",sans-serif;color:var(--dim);background:none;border:1px solid var(--line);padding:7px 12px;cursor:pointer;min-height:34px}
+.chips button:hover{border-color:var(--mint);color:var(--ink)}
+.chips button[aria-pressed="true"]{background:var(--mint);border-color:var(--mint);color:var(--deep)}
+.split{margin-top:22px}
+.split .bar{display:flex;height:12px;background:var(--line)}
+.split .bar i{background:var(--mint);transition:flex-basis .3s}.split .bar i+i{background:var(--gold)}
+.split .k{display:flex;justify-content:space-between;gap:14px;font-size:13px;font-weight:600;margin-top:8px}
+.split .k span::before{content:"";display:inline-block;width:10px;height:10px;margin-right:7px;background:var(--mint)}.split .k span+span::before{background:var(--gold)}
+#emi .btn.on{margin-top:24px}
+</style>
+<section id="emi"><div class="w two" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))">
+<div class="globe"><canvas id="stack" aria-hidden="true"></canvas><p class="cap" style="left:30%"><small>You borrow</small><span id="tp"></span></p><p class="cap" style="left:70%"><small>You pay in interest</small><span id="t2"></span></p></div>
+<div class="up"><h2>Know your <em>EMI</em> first</h2>
+<div class="f"><label for="amt">Loan amount</label><output id="oa" for="amt"></output><input id="amt" type="range" min="10000" max="500000" step="5000" value="100000">
+<div class="chips" id="chips" aria-label="Quick amounts"><button type="button" data-v="25000">₹25,000</button><button type="button" data-v="50000">₹50,000</button><button type="button" data-v="100000">₹1 lakh</button><button type="button" data-v="200000">₹2 lakh</button><button type="button" data-v="500000">₹5 lakh</button></div></div>
+<div class="f"><label for="mon">Repay over</label><output id="om" for="mon"></output><input id="mon" type="range" min="3" max="48" step="1" value="12"></div>
+<div class="f"><label for="rate">Yearly interest rate</label><output id="or" for="rate"></output><input id="rate" type="range" min="10" max="36" step="0.500" value="18"></div>
+<div class="sum" aria-live="polite"><p>Monthly EMI<b id="e1"></b></p><p>You repay in total<b id="e2"></b></p></div>
+<div class="split" aria-hidden="true"><div class="bar"><i id="bp"></i><i id="bi"></i></div><div class="k"><span id="lp">Principal</span><span id="li">Interest</span></div></div>
+<a class="btn on" href="#access" id="want">Request this loan</a>
+<p class="note">An illustration, not an offer. Your lender sets the actual rate, and fees are extra.</p></div>
+</div></section>
+
+<style>
+#faq h2{text-align:center;max-width:9em;margin-inline:auto}#faq .w>p{text-align:center;margin:20px auto 44px;max-width:420px}
+.qs{max-width:820px;margin:auto}
+details{background:#101514;border:1px solid var(--line);margin-top:-1px}
+summary{display:flex;justify-content:space-between;gap:20px;align-items:center;min-height:72px;padding:14px 22px;font-weight:700;font-size:18px;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";color:var(--mint);font-size:26px;font-weight:400;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}summary:hover{background:#17201e}
+details p{padding:0 22px 24px;max-width:66ch}
+</style>
+<section id="faq"><div class="w"><h2>Frequently asked <em>questions</em></h2><p>Straight answers before you share a single document.</p>
+<div class="qs">
+<details name="faq" class="up" open><summary>Is Rupezo a lender?</summary><p>No. Rupezo is the platform. The loan itself comes from a lending partner, whose name appears on your offer and your agreement.</p></details>
+<details name="faq" class="up"><summary>Who can apply?</summary><p>Salaried people, adult students and small-business owners in India. The lending partner makes the final decision on every application.</p></details>
+<details name="faq" class="up"><summary>What do I need to start?</summary><p>Your PAN, your Aadhaar and proof of income. Businesses may also be asked for GST records.</p></details>
+<details name="faq" class="up"><summary>How will I know the full cost?</summary><p>You receive a Key Facts Statement before you sign. It shows the annual percentage rate, all fees and your repayment schedule.</p></details>
+<details name="faq" class="up"><summary>Can I change my mind?</summary><p>Yes. Digital loans have a cooling-off period. Within it you can return the loan amount with the proportionate cost and leave without a penalty. Your lender's exact terms are in the Key Facts Statement.</p></details>
+<details name="faq" class="up"><summary>What happens if I miss an EMI?</summary><p>Late charges can apply and your credit score can fall. If a payment looks difficult, tell us before the due date.</p></details>
+<details name="faq" class="up"><summary>How does supplier finance work?</summary><p>You choose the material and the supplier. The lender pays the supplier, the supplier delivers to you, and you repay the lender over time.</p></details>
+</div></div></section>
+
+<style>
+#access{background:var(--mint);color:var(--deep);padding-block:clamp(56px,7vw,90px)}
+#access .w{display:flex;flex-wrap:wrap;gap:30px;align-items:end;justify-content:space-between}
+#access h2{max-width:10em}#access .w>div>p{color:var(--deep);font-weight:600;margin-top:18px;max-width:380px}
+#access .btn{background:var(--deep);border-color:var(--deep);color:#fff;font-size:16px;min-height:52px}#access .btn:hover{background:#0b4d40}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:min(520px,100%)}
+.form label{display:grid;gap:6px;font-size:13px;font-weight:700;color:var(--deep)}
+.form input,.form select{font:600 16px "Plus Jakarta Sans",sans-serif;color:var(--deep);background:#effcf7;border:2px solid var(--deep);padding:0 14px;height:50px;width:100%;border-radius:0}
+.form input:focus,.form select:focus{outline:3px solid var(--deep);outline-offset:2px}
+.form input[aria-invalid="true"]{border-color:#a3261c;background:#fff1ef}
+.form .full{grid-column:1/-1}
+.form .msg{grid-column:1/-1;font-size:14px;font-weight:600;color:var(--deep);min-height:1.4em}
+.form .msg.err{color:#a3261c}
+@media(max-width:560px){.form{grid-template-columns:1fr}}
+.mbar{display:none}
+@media(max-width:700px){.mbar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(2,8,7,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .3s}.mbar.show{transform:none}.mbar .btn{flex:1;min-width:0}footer{padding-bottom:110px}}
+footer{padding:70px 0 40px;font-size:15px}
+.ft{display:grid;grid-template-columns:2fr 1fr 1fr 2fr;gap:36px}
+.ft h3{font:700 15px "Plus Jakarta Sans",sans-serif;letter-spacing:0;text-transform:none;color:var(--mint);margin-bottom:10px}
+.ft a:not(.logo){display:block;text-decoration:none;padding:6px 0}.ft a:hover{color:var(--mint)}
+.ft p{max-width:300px;margin-top:14px}.ft dl{margin:0}.ft dt{font-weight:600}.ft dd{margin:0 0 12px;color:var(--dim)}
+.end{border-top:1px solid var(--line);margin-top:44px;padding-top:22px;font-size:14px}
+@media(max-width:820px){.ft{grid-template-columns:1fr 1fr}.ft>:first-child,.ft>:last-child{grid-column:1/-1}}
+</style>
+<section id="access"><div class="w"><div><h2>Be first when we open</h2><p>Join the early-access list. We'll write once, when applications open in your area.</p></div>
+<form class="form" id="form" novalidate>
+<label>Your name<input name="name" autocomplete="name" required></label>
+<label>Your town<input name="town" autocomplete="address-level2" required></label>
+<label class="full">Email or mobile number<input name="contact" autocomplete="email" required></label>
+<label class="full">What do you need?<select name="type" id="ltype"><option>Salaried loan</option><option>Small business loan</option><option>Supplier finance</option><option>Student loan</option></select></label>
+<button class="btn full" type="submit">Join the early-access list</button>
+<p class="msg" id="msg" role="status"></p>
+</form></div></section>
+<footer><div class="w"><div class="ft">
+<div><a class="logo" href="#home"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#6fdcb9"/><path d="M12 11h17M12 17.500h17M12 11h6c10 0 10 12.500 0 12.500h-5l11 9" fill="none" stroke="#06352c" stroke-width="3.600"/></svg>Rupezo</a><p>Clear credit for people and small businesses across India.</p></div>
+<div><h3>Explore</h3><a href="#loans">Loans</a><a href="#how">How it works</a><a href="#emi">EMI calculator</a></div>
+<div><h3>Company</h3><a href="#mission">Mission</a><a href="#faq">FAQ</a><a href="#access">Early access</a></div>
+<div><h3>Disclosures</h3><dl><dt>Lending partners</dt><dd>Named on every offer, and listed here at launch</dd><dt>Grievance officer</dt><dd>Contact details published at launch</dd><dt>Contact</dt><dd><a href="mailto:sahil@rupezo.online" style="display:inline;padding:0">sahil@rupezo.online</a></dd></dl></div>
+</div><p class="end">© 2026 Rupezo. Privacy policy and terms are published at launch. Rupezo is a platform, not a lender. Loans are subject to the lending partner's approval. Borrow only what you can repay.</p></div></footer>
+
+<div class="mbar" aria-label="Quick actions"><a class="btn" href="#emi">Check EMI</a><a class="btn on" href="#access">Get early access</a></div>
+<script>
+{
+const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)');
+// loan deck
+const cards=[...document.querySelectorAll('.card')];let cur=0;
+const deal=n=>{cur=(n+4)%4;cards.forEach((c,i)=>{const p=(i-cur+4)%4;c.dataset.p=p;c.setAttribute('aria-hidden',p>0)})};
+const pips=[...$('dots').children];
+const deal0=deal;const dealD=n=>{deal0(n);pips.forEach((d,i)=>d.setAttribute('aria-current',i===cur))};
+dealD(0);$('next').onclick=()=>dealD(cur+1);$('prev').onclick=()=>dealD(cur-1);cards.forEach((c,i)=>c.onclick=()=>dealD(i));pips.forEach((d,i)=>d.onclick=()=>dealD(i));
+{let sx=null;const dk=$('deck');dk.addEventListener('pointerdown',e=>{sx=e.clientX});dk.addEventListener('pointerup',e=>{if(sx!==null){const d=e.clientX-sx;if(Math.abs(d)>40)dealD(cur+(d<0?1:-1));sx=null}})}
+// header: menu, progress, active link, mobile bar
+const top=$('top'),nav=$('nav'),menu=$('menu'),prog=$('prog');
+const setMenu=o=>{menu.setAttribute('aria-expanded',o);menu.setAttribute('aria-label',o?'Close menu':'Open menu');nav.classList.toggle('open',o)};
+menu.onclick=()=>setMenu(menu.getAttribute('aria-expanded')!=='true');
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
+const mbar=document.querySelector('.mbar');let accessSeen=false;
+const onScroll=()=>{const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;top.classList.toggle('s',y>10);prog.style.transform=`scaleX(${h>0?y/h:0})`;mbar&&mbar.classList.toggle('show',y>innerHeight*.8&&!accessSeen)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const links=new Map([...nav.querySelectorAll('a:not(.cta)')].map(a=>[a.hash.slice(1),a]));
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.target.id==='access')return;const a=links.get(e.target.id);if(a&&e.isIntersecting){links.forEach(l=>l.classList.remove('cur'));a.classList.add('cur')}}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('section[id]').forEach(s=>so.observe(s));
+new IntersectionObserver(es=>es.forEach(e=>{accessSeen=e.isIntersecting;onScroll()})).observe($('access'));
+// early-access form
+$('form').addEventListener('submit',e=>{e.preventDefault();const f=e.target,msg=$('msg');let bad=null;
+[...f.querySelectorAll('input')].forEach(i=>{const ok=i.value.trim().length>1&&(i.name!=='contact'||/@.+\.|^[+\d][\d\s-]{8,}$/.test(i.value.trim()));i.setAttribute('aria-invalid',!ok);if(!ok&&!bad)bad=i});
+if(bad){msg.className='msg err';msg.textContent=bad.name==='contact'?'Enter an email address or a 10-digit mobile number.':'Fill in your '+bad.name+' to join the list.';bad.focus();return}
+const d=Object.fromEntries(new FormData(f));
+location.href='mailto:sahil@rupezo.online?subject='+encodeURIComponent('Early access: '+d.type)+'&body='+encodeURIComponent(`Name: ${d.name}\nTown: ${d.town}\nContact: ${d.contact}\nLooking for: ${d.type}`);
+msg.className='msg';msg.textContent='Your email app is opening with these details. Send it and you are on the list.'});
+// steps rail
+const rail=$('rail'),go=d=>rail.scrollBy({left:d*310,behavior:calm.matches?'auto':'smooth'});
+$('sn').onclick=()=>go(1);$('sp').onclick=()=>go(-1);
+rail.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();go(d)}};
+// EMI
+const rs=n=>'₹'+Math.round(n).toLocaleString('en-IN');
+let onCalc=()=>{};
+const calc=()=>{const P=+$('amt').value,n=+$('mon').value,y=+$('rate').value,r=y/1200,q=(1+r)**n,E=P*r*q/(q-1);
+$('oa').textContent=rs(P);$('om').textContent=n+' months';$('or').textContent=y+'%';
+$('e1').textContent=rs(E);$('e2').textContent=rs(E*n);$('t2').textContent=rs(E*n-P);
+$('k1').textContent=rs(P);$('k2').textContent=n+' months';$('k3').textContent=y+'%';$('k4').textContent=rs(E*n-P);$('k5').textContent=rs(E);
+['amt','mon','rate'].forEach(i=>{const s=$(i);s.style.setProperty('--v',(s.value-s.min)/(s.max-s.min)*100+'%')});
+const pi=P/(E*n)*100;$('bp').style.flexBasis=pi+'%';$('bi').style.flexBasis=(100-pi)+'%';$('lp').textContent='Principal '+Math.round(pi)+'%';$('li').textContent='Interest '+Math.round(100-pi)+'%';
+[...$('chips').children].forEach(b=>b.setAttribute('aria-pressed',+b.dataset.v===P));onCalc(P,E*n-P)};
+['amt','mon','rate'].forEach(i=>$(i).oninput=calc);calc();
+[...$('chips').children].forEach(b=>b.onclick=()=>{$('amt').value=b.dataset.v;calc()});
+// count-up
+if(!calm.matches)document.querySelectorAll('[data-n]').forEach(e=>{const N=+e.dataset.n,s=performance.now();const f=t=>{const k=Math.min(1,Math.max(0,t-s)/1500);e.textContent=Math.round(N*(1-(1-k)**3));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)});
+// falling money (page-wide) + EMI coin stacks
+const fit=c=>{const d=Math.min(2,devicePixelRatio||1),w=c.clientWidth,h=c.clientHeight;if(c.width!==Math.round(w*d)||c.height!==Math.round(h*d)){c.width=Math.round(w*d);c.height=Math.round(h*d)}const x=c.getContext('2d');x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,w,h);return[x,w,h]};
+const INK='#01080a',rnd=(a,b)=>a+Math.random()*(b-a);
+const coinFace=(x,r,face,edge,glyph)=>{x.lineWidth=Math.max(1.5,r*.09);x.strokeStyle=INK;
+x.fillStyle=edge;x.beginPath();x.arc(r*.12,r*.12,r,0,7);x.fill();
+x.fillStyle=face;x.beginPath();x.arc(0,0,r,0,7);x.fill();x.stroke();
+x.setLineDash([r*.22,r*.12]);x.strokeStyle=edge;x.lineWidth=Math.max(1,r*.07);x.beginPath();x.arc(0,0,r*.76,0,7);x.stroke();x.setLineDash([]);
+x.fillStyle=glyph;x.font=`800 ${r*1.05}px "Plus Jakarta Sans",sans-serif`;x.textAlign='center';x.textBaseline='middle';x.fillText('₹',0,r*.06)};
+const note=(x,w)=>{const h=w*.48;x.lineWidth=Math.max(1.5,w*.03);x.strokeStyle=INK;
+x.fillStyle='#bfeedd';x.fillRect(-w/2,-h/2,w,h);x.strokeRect(-w/2,-h/2,w,h);
+x.fillStyle='#8fd6bd';x.fillRect(-w/2+w*.07,-h/2+h*.14,w*.86,h*.72);
+x.fillStyle='#f6fbf9';x.beginPath();x.arc(w*.18,0,h*.26,0,7);x.fill();x.stroke();
+x.fillStyle='#06352c';x.font=`800 ${h*.36}px "Plus Jakarta Sans",sans-serif`;x.textAlign='center';x.textBaseline='middle';x.fillText('₹',w*.18,h*.02);
+x.fillRect(-w*.36,-h*.16,w*.3,h*.08);x.fillRect(-w*.36,h*.02,w*.2,h*.08)};
+const rain=$('rain'),drops=[];let lastY=scrollY,rw=0,rh=0;
+const spawn=(top)=>{const z=rnd(.3,1),k=Math.random();return{z,x:rnd(-.05,1.05),y:top?rnd(-.1,1):rnd(-.25,-.08),kind:k<.45?'note':k<.75?'mint':'gold',s:rnd(0,6.3),sp:rnd(.6,1.6)*(Math.random()<.5?-1:1),sw:rnd(.3,1)}};
+const seed=()=>{const n=Math.max(4,Math.min(10,Math.round(innerWidth*innerHeight/110000)));drops.length=0;for(let i=0;i<n;i++)drops.push(spawn(true));drops.sort((a,b)=>a.z-b.z)};seed();
+const drawRain=(t,dt)=>{const[x,w,h]=fit(rain);rw=w;rh=h;const dy=scrollY-lastY;lastY=scrollY;
+drops.forEach((d,i)=>{d.y+=(dt*(28+70*d.z)-dy*d.z*.35)/h;d.s+=dt*d.sp;
+if(d.y>1.12||d.y<-.4){drops[i]=Object.assign(spawn(false),{z:d.z});if(dy<-2&&d.y<-.4)drops[i].y=1.05;return}
+const SZ=Math.min(1,.55+w/2000);const px=d.x*w+Math.sin(d.s*.7)*26*d.sw,py=d.y*h;x.save();x.translate(px,py);x.globalAlpha=.14+.34*d.z;
+if(d.kind==='note'){x.rotate(Math.sin(d.s)*.6);x.scale(1,.35+.65*Math.abs(Math.cos(d.s*.8)));note(x,(40+50*d.z)*SZ)}
+else{x.rotate(d.s*.15);x.scale(.15+.85*Math.abs(Math.cos(d.s)),1);const r=(8+16*d.z)*SZ;d.kind==='mint'?coinFace(x,r,'#6fdcb9','#2c8f76','#06352c'):coinFace(x,r,'#f0b45c','#b0752a','#4a2a06')}
+x.restore()})};
+// coin stacks
+const sc=$('stack'),UNIT=12500;let want=[0,0];const piles=[[],[]];
+onCalc=(P,I)=>{want=[Math.min(24,Math.max(1,Math.ceil(P/UNIT))),Math.min(24,Math.max(1,Math.ceil(I/UNIT)))];$('tp').textContent=rs(P);wake()};
+const syncStack=()=>piles.forEach((p,k)=>{while(p.length>want[k])p.pop();let n=0;while(p.length<want[k])p.push({i:p.length,y:calm.matches?null:-50,delay:calm.matches?0:.06*n++,v:0})});
+const drawStack=dt=>{syncStack();const[x,w,h]=fit(sc),rx=Math.min(w*.15,78),ry=rx*.34,th=Math.min(rx*.26,(h*.64)/24),base=h*.78;
+[[.3,'#6fdcb9','#2c8f76','#06352c'],[.7,'#f0b45c','#b0752a','#4a2a06']].forEach(([fx,face,edge,gl],k)=>{const cx=w*fx;
+x.fillStyle='rgba(111,220,185,.08)';x.beginPath();x.ellipse(cx,base+th+ry*.3,rx*1.4,ry*1.25,0,0,7);x.fill();
+piles[k].forEach(c=>{const ty=base-c.i*th;if(c.y===null||calm.matches){c.y=ty;c.v=0;c.delay=0}
+if(c.delay>0){c.delay-=dt;return}
+if(c.y<ty||c.v<0){c.v+=2600*dt;c.y+=c.v*dt}
+if(c.y>=ty){c.y=ty;c.v=c.v>300?-c.v*.2:0}
+const y=c.y;x.lineWidth=2;x.strokeStyle=INK;
+x.fillStyle=edge;x.beginPath();x.ellipse(cx,y+th,rx,ry,0,0,Math.PI);x.lineTo(cx-rx,y);x.ellipse(cx,y,rx,ry,0,Math.PI,0,true);x.closePath();x.fill();x.stroke();
+x.fillStyle=face;x.beginPath();x.ellipse(cx,y,rx,ry,0,0,7);x.fill();x.stroke();
+x.strokeStyle=edge;x.setLineDash([6,4]);x.beginPath();x.ellipse(cx,y,rx*.74,ry*.7,0,0,7);x.stroke();x.setLineDash([]);
+x.save();x.translate(cx,y);x.scale(1,.42);x.fillStyle=gl;x.font=`800 ${rx*.8}px "Plus Jakarta Sans",sans-serif`;x.textAlign='center';x.textBaseline='middle';x.fillText('₹',0,4);x.restore()})})};
+let raf=0,prev=0,stackVis=false;
+const loop=t=>{const dt=Math.min(.05,prev?(t-prev)/1000:0);prev=t;drawRain(t,dt);if(stackVis)drawStack(dt);raf=requestAnimationFrame(loop)};
+const wake=()=>{if(calm.matches){cancelAnimationFrame(raf);raf=0;prev=0;drawRain(0,0);drawStack(0);return}if(!raf)raf=requestAnimationFrame(loop)};
+new IntersectionObserver(es=>es.forEach(e=>{stackVis=e.isIntersecting;wake()})).observe(sc);
+addEventListener('resize',()=>{seed();wake()});calm.onchange=wake;
+calc();wake();
+}
+</script>
+</body>
+</html>
