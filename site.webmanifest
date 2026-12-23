@@ -1,0 +1,13 @@
+{
+  "name": "Rupezo",
+  "short_name": "Rupezo",
+  "description": "Online personal and business loans for India's growing towns.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020807",
+  "theme_color": "#020807",
+  "icons": [
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
